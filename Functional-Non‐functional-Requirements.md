@@ -33,10 +33,10 @@ This page will list all the functional/non-functional requirements for the game 
 * Invaders move right until they hit a wall, which reverses their direction
 * When invaders hit a wall, they move downwards, towards the player
 * Invaders have collision so that they can register bullet hits
-* Invaders should die (disapear and add points) when hit by a bullet
+* Invaders should die (disappear and add points) when hit by a bullet
 * Invaders should shoot bullets randomly
-* Bombs are slower
-* Zigzags are faster
+ * Bombs are slower
+ * Zigzags are faster
 * As more invaders are killed, their speed increases
 * Special UFO Invader that appears occasionally, gives a high point value
 ***
