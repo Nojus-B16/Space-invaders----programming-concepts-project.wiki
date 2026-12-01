@@ -25,9 +25,9 @@ This page will list all the functional/non-functional requirements for the game 
 * reliability(reduce crashing, glitches)
 
 ***
-#The Invaders
+# The Invaders
 ***
-##Functional Requirements
+### Functional Requirements
 ***
 Array of invaders, 11 wide and 5 tall
 Invaders move right until they hit a wall, which reverses their direction
@@ -40,7 +40,7 @@ Zigzags are faster
 As more invaders are killed, their speed increases
 Special UFO Invader that appears occasionally, gives a high point value
 ***
-Non-Functional Requirements##
+### Non-Functional Requirements
 ***
 Invaders have three distinct appearances, depending on their position in the array
 Sound effects on death
